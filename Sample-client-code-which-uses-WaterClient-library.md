@@ -1,6 +1,7 @@
 Sample code using WaterClient
 
-`#include <waterClient.h>
+```cpp
+#include <waterClient.h>
 
 #define SLAVE_ID 101
 #define CONNECT_TIMEOUT_SEC 5
@@ -53,4 +54,5 @@ void loop()
         sleepWithProcess();
 
         //delay(10000);
-}`
+}
+```
