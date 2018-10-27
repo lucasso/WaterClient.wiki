@@ -13,7 +13,8 @@ WaterClient* waterClient;
 
 void setup()
 {
-        waterClient = new WaterClient(PIN_CONNECTED_TO_BOTH_DE_AND_RE, &Serial1, SLAVE_ID, CONNECT_TIMEOUT_SEC);
+        waterClient = new WaterClient(
+           PIN_CONNECTED_TO_BOTH_DE_AND_RE, &Serial1, SLAVE_ID, CONNECT_TIMEOUT_SEC);
 
         LOG("mirek started");
 }
